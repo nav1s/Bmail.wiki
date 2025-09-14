@@ -1,4 +1,3 @@
-# Running the System
 ## Cloning the Repository
 
 ```bash
