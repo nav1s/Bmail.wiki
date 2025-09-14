@@ -6,7 +6,7 @@ Each screenshot is accompanied by a brief description.
 
 ## Registration Page
 _Description: The registration page allows new users to create a Bmail account._
-[[wiki/assets/web-screenshots/register-page.png]]
+[[https://github.com/nav1s/Bmail/blob/main/wiki/assets/web-screenshots/compose-mail.png|compose mail]]
 
 ---
 
