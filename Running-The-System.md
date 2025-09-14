@@ -15,6 +15,15 @@ cd bmail
 - Docker
 - Docker Compose
 
+### Creating an env file                                                                                                                                                                                                            
+                                                                                                                                                                                                                                    
+```bash
+# Generate a secure JWT secret token
+node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+# Create .env file with the JWT token
+echo "JWT_SECRET=your_generated_token_here" > src/webServer/.env.prod
+```
+
 ### Steps to run the web server
 After cloning the repository, navigate to the `bmail` directory and run the following commands:
 ```bash
